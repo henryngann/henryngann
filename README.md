@@ -28,8 +28,7 @@
 
 ### featured work
 
-- 🧭 **Project M** — WIP: onboarding flows, risk profiling, and explainer UI  
-  `react · typescript · vercel · playwright · java · spring boot · postgreSQL`
+- 🏆 **Madhaus Hackathon Winner**: daily missions system built to drive player retention
 - 🧭 **Bearish Or Bullish** — Pattern Recognition Game  
   `react · typescript · vercel `
 - 🏆 **Hackathon 2021 Winner** — fast prototype → polished demo → 🥇  
