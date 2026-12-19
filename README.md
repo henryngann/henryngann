@@ -1,43 +1,51 @@
-
-
-
-<h1 align="center">hey, i'm henry <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" height="28" alt="wave"></h1>
+<a href="https://henryngan.com"><img src="./assets/banner.svg" width="100%" alt="Henry Ngan: frontend engineer building real-time betting and casino UIs, based in Toronto" /></a>
 
 <p align="center">
-  Pokemon Collector • full-stack Software Engineer • hackathon winner (2021) 🏆
+  <a href="https://henryngan.com"><img alt="Portfolio" src="https://img.shields.io/badge/henryngan.com-18181b?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/henryngan"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:henrynganwork@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-c14438?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-<p align="center">
-  <a href="https://henryngan.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-henryngan.com-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="mailto:henrynganwork@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-henrynganwork%40gmail.com-c14438?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/henryngan"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-henryngan-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</p>
+### right now
 
----
+<table>
+<tr>
+<td valign="top" width="50%">
 
-### about me
+**on the clock**
 
-- 🧑🏽‍💻 Frontend Engineer at **Madhaus** 
-- 🧠 learning about **Three.js** and exploring AI integrations.
-- 🏀 🏐 big on **basketball**, **volleyball** and **pickleball** — ask me about any pick-up games!!
-- 🎒 **Pokémon** Collector! Searching for P.M 1996 JP Slabs, BGS and TAG 10's specifically.
-- 🏙️ based in **downtown Toronto**
-- 💡 always down to jam on ideas — **got one? let’s talk!**
+- frontend at **Madhaus**: white-label casino & sportsbook platforms
+- live betting, betslip, casino lobby, search, experiments
+- AI-native workflow: Claude Code on everything I ship
+- learning **Three.js**
 
----
+</td>
+<td valign="top" width="50%">
+
+**off the clock**
+
+- hunting **1996 JP Pokémon** slabs (BGS / TAG 10s)
+- pick-up **basketball**, **volleyball** and **pickleball** in Toronto
+- always down to jam on ideas
+- hackathon winner, 2021
+
+</td>
+</tr>
+</table>
+
+### stack
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,postgres,supabase,vercel,threejs,java,spring,git&perline=12" alt="TypeScript, React, Next.js, Tailwind, Node, Postgres, Supabase, Vercel, Three.js, Java, Spring, Git" />
 
 ### featured work
 
-- 🧭 **Project M** — WIP: onboarding flows, risk profiling, and explainer UI  
-  `react · typescript · vercel · playwright · java · spring boot · postgreSQL`
-- 🧭 **Bearish Or Bullish** — Pattern Recognition Game  
-  `react · typescript · vercel `
-- 🏆 **Hackathon 2021 Winner** — fast prototype → polished demo → 🥇  
-  `react · node · postgresql · twilio API`
+<p>
+  <a href="https://mesoplox.com"><img src="./assets/card-mesoplox.svg" width="49%" alt="Mesoplox: item marketplace for MapleStory Classic World" /></a>
+  <img src="./assets/card-project-m.svg" width="49%" alt="Project M: onboarding flows, risk profiling and explainer UI" />
+  <img src="./assets/card-bearish-or-bullish.svg" width="49%" alt="Bearish or Bullish: chart-pattern recognition game" />
+  <img src="./assets/card-hackathon-2021.svg" width="49%" alt="Hackathon 2021 winner" />
+</p>
 
+### let's talk
 
-
-### let’s connect
-
-Got an idea or want to hoop in Toronto? DM me or shoot an email.  
-<strong>Open to collabs, mentorship chats, and cool web experiments.</strong>
+Got an idea, want a mentorship chat, or need one more for a run in Toronto? [Email me](mailto:henrynganwork@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/henryngan).
